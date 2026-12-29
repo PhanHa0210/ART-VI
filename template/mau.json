@@ -1,0 +1,49 @@
+{
+  "scenes": [
+    {
+      "name": "quy-di-choi",
+      "layout": "duo",
+      "bapMotion": "jump",
+      "bongMotion": "wave",
+      "title": ["Mỗi ngày để dành", "một chút nhé!"],
+      "label": "Quỹ đi chơi",
+      "rows": [["coin", "Mỗi ngày", "20.000 đ"], ["calendar", "Số ngày", "× 7"]],
+      "amount": "140.000 đ",
+      "note": "Bắp và Bông cùng tiết kiệm",
+      "accent": "yellow",
+      "prop": "wallet",
+      "bap": "joy",
+      "bong": "joy"
+    },
+    {
+      "name": "in-anh",
+      "layout": "duo",
+      "bapMotion": "cheer",
+      "bongMotion": "surprise",
+      "title": ["Tớ muốn in ảnh", "của hai đứa!"],
+      "label": "Ảnh kỷ niệm",
+      "rows": [["photo", "Mỗi tấm", "5.000 đ"], ["heart", "Số tấm", "× 4"]],
+      "amount": "20.000 đ",
+      "note": "Mỗi đứa giữ hai tấm",
+      "accent": "mint",
+      "prop": "print",
+      "bap": "joy",
+      "bong": "oops"
+    },
+    {
+      "name": "bua-xe",
+      "layout": "duo",
+      "bapMotion": "look",
+      "bongMotion": "cry",
+      "title": ["Bữa xế hôm nay", "hết bao nhiêu?"],
+      "label": "Bữa xế",
+      "rows": [["heart", "Bánh", "25.000 đ"], ["coin", "Sữa", "15.000 đ"]],
+      "amount": "40.000 đ",
+      "note": "",
+      "accent": "peach",
+      "prop": "sum",
+      "bap": "oops",
+      "bong": "cry"
+    }
+  ]
+}

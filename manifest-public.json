@@ -1,7 +1,7 @@
 {
-  "release": "2026-12-29 ART-VI 2D clean source",
+  "release": "ART-VI · Bắp & Bông",
   "skills": 7,
-  "renderer": "V13 source geometry, portable packaging",
+  "renderer": "Bắp & Bông · SVG, offline editor, motion library and 9:16 layouts",
   "private_audio_or_model_weights": false,
   "included_files": [
     {
@@ -11,58 +11,394 @@
       "git_blob_sha1": "22323f49e287b89b967a28da2b9afadba49a7b0d"
     },
     {
+      "path": "AGENTS.md",
+      "bytes": 1482,
+      "sha256": "7fe51140c6ff7372a5b29132e0bbe2e61d3e3cff002c8d86c8ad995d8f079331",
+      "git_blob_sha1": "28bfeed2aa51f2879fa7d8bcaebe31e9495c907f"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 9222,
+      "sha256": "9507aafe042fc2140208e460373032050711dd84cc4fa3728875bc7ac100d177",
+      "git_blob_sha1": "57fda4606f402f36c48b03f89edc85e62016dad1"
+    },
+    {
       "path": "NOTICE.md",
-      "bytes": 934,
-      "sha256": "47f4662699f65d493661ddb7b6682d810b97b33abd7d9a2e1f95f91b08d1e05d",
-      "git_blob_sha1": "fb3acd6b5d20a4b7ea49b43af059ae174c853e2a"
+      "bytes": 900,
+      "sha256": "3374e6446f75a2c29054c004e1a0b8fda5b9d8bbc243619707c3a90dc1f40ff4",
+      "git_blob_sha1": "1569c1c0534e94cb655dd9599cf6e12e4620e666"
     },
     {
       "path": "README.md",
-      "bytes": 4354,
-      "sha256": "d5fa48a53e6b240166e08c1a2409e6de5c25d48f6ccb0b022345837c847b250f",
-      "git_blob_sha1": "25dd864c604b8f7f52205f3f7a13b6883d35da0a"
+      "bytes": 4243,
+      "sha256": "bd325f8f75117bc84bcefbfab910fec414c79b256dc1bb9baf97864956f2a9c9",
+      "git_blob_sha1": "b00f78a0922228803404bbc7fac3780cd40b46c5"
     },
     {
-      "path": "assets/characters/mascot-v11.svg",
-      "bytes": 28934,
-      "sha256": "7e9cefe0d8db1c2e321adac571fbb8f5420c27750e33ba682d72132cff86b688",
-      "git_blob_sha1": "76fa6edaa848dbee1ea1a9a01615f8dfe2c62903"
+      "path": "assets/characters/bap-cry.svg",
+      "bytes": 3080,
+      "sha256": "94e47ce0005bef334009d6b888fed720881680de204b1e6e23e1894f203fd432",
+      "git_blob_sha1": "19a585f84d2aa72d9e1a45b00140519aaf09cc12"
     },
     {
-      "path": "assets/fonts/Anton-OFL.txt",
-      "bytes": 4484,
-      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
-      "git_blob_sha1": "93feddee37145696e123ea65a6772cab09663f9e"
+      "path": "assets/characters/bap-joy.svg",
+      "bytes": 3113,
+      "sha256": "9ba3b5143db418d55abf6dd595a4a13748bb09c579d587ab6b56b462fd7dba26",
+      "git_blob_sha1": "2742abce8b26582f3e9e388aab0c2eae3210d898"
     },
     {
-      "path": "assets/fonts/Anton-Regular.ttf",
-      "bytes": 170812,
-      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
-      "git_blob_sha1": "4d65707db9d8663ccfa99cd28cd3a4e0025be178"
+      "path": "assets/characters/bap-look.svg",
+      "bytes": 3060,
+      "sha256": "0a6c43a82e4fadd9e2c1cb7502e378c3307829f8ea784e4470605d3d9a75ac9b",
+      "git_blob_sha1": "a3d0619985ddda70a73027f9fd3a422a627b4395"
+    },
+    {
+      "path": "assets/characters/bap-oops.svg",
+      "bytes": 3244,
+      "sha256": "20d58881d397efc00d899b014d59f6c17a85d57c2cd8fb431a51179eca5d7b1c",
+      "git_blob_sha1": "3b96c4e12817a4530b8bcc1fc62205ae61003d8b"
+    },
+    {
+      "path": "assets/characters/bap-push.svg",
+      "bytes": 2969,
+      "sha256": "473a6e673c1c957fa9c65d82b909c4991892ce3d3ad59de4b967525fa44a8831",
+      "git_blob_sha1": "7c3d81ee3ce043f422bfafc1a27d8c4b83d2e58a"
+    },
+    {
+      "path": "assets/characters/bong-cry.svg",
+      "bytes": 3629,
+      "sha256": "d186de68dcbaa392940d518963277a7e2d2ffe66da30d0453b1c7165e3f5b644",
+      "git_blob_sha1": "107c03dab1dc3812dcc33965ead07600395a4341"
+    },
+    {
+      "path": "assets/characters/bong-joy.svg",
+      "bytes": 3538,
+      "sha256": "3d96a9aab3eb29576b91f75b95cca73b2cb187510169f143deb2c1ddc9df27fe",
+      "git_blob_sha1": "467098e359625164173895a095a99aeab8e1d02d"
+    },
+    {
+      "path": "assets/characters/bong-look.svg",
+      "bytes": 3612,
+      "sha256": "4331cfb30953393629e6dcabce11644f90eae321e3d72a7dc32cb4aee5197026",
+      "git_blob_sha1": "d4cf2a5b76b96cf1d65723e25853e390b700ff6c"
+    },
+    {
+      "path": "assets/characters/bong-oops.svg",
+      "bytes": 3703,
+      "sha256": "6531c209d9d4cc786dc135316e7bd5d98df462293b9b177fb41407bde782e48a",
+      "git_blob_sha1": "83c47bd54d4ecfc438c1a6faec7605418e6b244b"
+    },
+    {
+      "path": "assets/characters/bong-push.svg",
+      "bytes": 3518,
+      "sha256": "ab75f3ae1def589e76aac1f5fd41fa6e3f8ea391230352ed88d8040f7f40732a",
+      "git_blob_sha1": "ec4dcfd863cbf2d124205d91ec7bc2c099519cbb"
+    },
+    {
+      "path": "assets/cu-dong.webp",
+      "bytes": 472042,
+      "sha256": "03f67bf01671fa0db603b220e60ced2b588072ff5161d40265bf6b946ef6a4fe",
+      "git_blob_sha1": "2566796919337711afb71bd938aeef5ad87dbdce"
+    },
+    {
+      "path": "assets/fonts/PatrickHand-OFL.txt",
+      "bytes": 4376,
+      "sha256": "377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1",
+      "git_blob_sha1": "4d5f9447f48357b6a4ac294604954b274059d119"
+    },
+    {
+      "path": "assets/fonts/PatrickHand-Regular.ttf",
+      "bytes": 214772,
+      "sha256": "0f173b3e6cb6d1af25babf7f0057c5ac4ee11f9992b0469bb817e967ef4ad0fc",
+      "git_blob_sha1": "fb45ccdbd344ab7f9f4ae98792521405e48cda3e"
     },
     {
       "path": "assets/fonts/README.md",
-      "bytes": 611,
-      "sha256": "09af6380e7e783d8390ff1916051741c44f35566c76ae7958c37d93013c8a56c",
-      "git_blob_sha1": "dfd58556e5675a7d3c4e857b5255cf52e1f8cf7a"
+      "bytes": 587,
+      "sha256": "86cfb312999ce26ed2fe02abeb4e937ca86e246d54fb3e79856fb65632861044",
+      "git_blob_sha1": "e76455f26751c37405ef022c1373126681a3983e"
     },
     {
-      "path": "assets/fonts/Roboto-Bold-700.ttf",
-      "bytes": 159900,
-      "sha256": "4aaf8c5b661a386998c2e70cf2b87e2440f5404e0b8fd81164f0413fb3435ec6",
-      "git_blob_sha1": "651618564b510664348f0419d7869be392ebd666"
+      "path": "assets/layouts/bap.svg",
+      "bytes": 36087,
+      "sha256": "62691c8dafbe4bfd546d72c09d941c677ff8671e6407bda01b03a24aea7907ec",
+      "git_blob_sha1": "fc3bf448670098b079e4a49831b02827d99d7ff0"
     },
     {
-      "path": "assets/fonts/Roboto-OFL.txt",
-      "bytes": 4394,
-      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
-      "git_blob_sha1": "9c48e05a24fa2267e207ecf17560291b5621c197"
+      "path": "assets/layouts/bong.svg",
+      "bytes": 35989,
+      "sha256": "64d9045360103ade1bd861cd6e8e922872dcfee2f46b25197b1f6a1a96d98a29",
+      "git_blob_sha1": "0f3e922385a0041f150d249fde5a1f8a6e1bd316"
+    },
+    {
+      "path": "assets/layouts/cover.svg",
+      "bytes": 20187,
+      "sha256": "19205020d6d86d92508f223f6077d7d0762bf3b32654e4d266cedc0ebfb9ed58",
+      "git_blob_sha1": "1d119b2c1bbab288f62c4f77fe64d94add28070e"
+    },
+    {
+      "path": "assets/layouts/dialogue.svg",
+      "bytes": 17012,
+      "sha256": "0a70bebb2ff9ac2f9552b81cd419728016915f5c9c637ddebb74a782b5260338",
+      "git_blob_sha1": "4de1fc22b79ad51823bc40f8f4f46170ffc36abf"
+    },
+    {
+      "path": "assets/layouts/duo.svg",
+      "bytes": 42863,
+      "sha256": "1bb0f3d1d711f2de01dcf16ad9898f33e67026ec476445f95f69fc85ecdac0a6",
+      "git_blob_sha1": "b5fca06106160bfcd52454dae92f3485a0785d90"
+    },
+    {
+      "path": "assets/layouts/result.svg",
+      "bytes": 24560,
+      "sha256": "b1e746930baf9541cb10feb7954fff026323e36e9bc60b893b5640e269906318",
+      "git_blob_sha1": "0ec981696991e77ef1e60064e92d3531d26efc2b"
+    },
+    {
+      "path": "assets/motions/bap/blink.svg",
+      "bytes": 55090,
+      "sha256": "1c968d1a8b80b81d3312d7ce7c9c95dc5d802930062998e664e1045a27a6a2de",
+      "git_blob_sha1": "82b7650a795ea548a8bd3559172a2fc92e49e6b4"
+    },
+    {
+      "path": "assets/motions/bap/cheer.svg",
+      "bytes": 55984,
+      "sha256": "86e9a0b9bc9f3a588ea3447eaad4ce051e15d7f8c2caf4a57b3ddaf6545d82bf",
+      "git_blob_sha1": "e8436eb4b76b8fa0a5341de70f5f8a13a90f0ea6"
+    },
+    {
+      "path": "assets/motions/bap/cry.svg",
+      "bytes": 56459,
+      "sha256": "83b5931253983acf3986ca4a453466e2a165e97732aa9ea2064713e0af90cf9a",
+      "git_blob_sha1": "4553755ab724738c9ff9352d4b22797a793e67a8"
+    },
+    {
+      "path": "assets/motions/bap/jump.svg",
+      "bytes": 56259,
+      "sha256": "b6f899cbeafa5578c5dc48cb2e6fe2f1e56bbf8c1cf1f4a4ab5df8ae1f731ef7",
+      "git_blob_sha1": "14ed131d79a748ce4d3520c43b46493460ed1ea6"
+    },
+    {
+      "path": "assets/motions/bap/look.svg",
+      "bytes": 55938,
+      "sha256": "fdaf6a64ad6dd7863fecde2d44b5063e858608b50e62f2964f3f677a41c8959b",
+      "git_blob_sha1": "bf1f6304f92b9f7a73bc5ea0e1a4ea239fe98be1"
+    },
+    {
+      "path": "assets/motions/bap/nod.svg",
+      "bytes": 55868,
+      "sha256": "a9e13882ab4d656aa0551e86bbed1541e60e8c8091e2d5c158d83a25f618ec88",
+      "git_blob_sha1": "93bbdfd22539a83dc907c462fc2f5180fbc2038b"
+    },
+    {
+      "path": "assets/motions/bap/point.svg",
+      "bytes": 56284,
+      "sha256": "317d9dec16aa1f433ba241a8a8b438718659eb77fa3dd59181722d1b5c9a7c3c",
+      "git_blob_sha1": "d4e7e5215c73feda5761414f768d015b0582f3e6"
+    },
+    {
+      "path": "assets/motions/bap/push.svg",
+      "bytes": 55466,
+      "sha256": "d6a4452a42afd0d79b9f6d79c274c651980da4abaa51e9aa0372b046ddbe34f2",
+      "git_blob_sha1": "8b01b1687540cfae25a978e3cbd6fc96b8dc3f37"
+    },
+    {
+      "path": "assets/motions/bap/surprise.svg",
+      "bytes": 57468,
+      "sha256": "15e6b9f9c97238863259dbaad5e2ae895b8731dc316d519054e37e618b50fe60",
+      "git_blob_sha1": "5d0338d33c95ed14a1f078d1f20457bcf2c81155"
+    },
+    {
+      "path": "assets/motions/bap/wave.svg",
+      "bytes": 55926,
+      "sha256": "75465f8c272ee0d691835cde7b141efe9850b3880707855d24fd0784217afbf0",
+      "git_blob_sha1": "81b94b3a2888cb5fa4d6a948b287417a18e903d8"
+    },
+    {
+      "path": "assets/motions/bong/blink.svg",
+      "bytes": 65026,
+      "sha256": "815e8c40f4a5f70be9678d2319f363839d5b637821292d55078b55fa45ec9576",
+      "git_blob_sha1": "1224bc333891c4038319bde4a808c5ea92d130a9"
+    },
+    {
+      "path": "assets/motions/bong/cheer.svg",
+      "bytes": 64548,
+      "sha256": "c6d916ec0e4970646d4f3e7747058df04b6942d76a85e1bd1d91634d5568a741",
+      "git_blob_sha1": "a761d517ba2b46452c5f837751e77d5040bb3454"
+    },
+    {
+      "path": "assets/motions/bong/cry.svg",
+      "bytes": 65981,
+      "sha256": "756ea3ec8a8f3eb34c0ac79d61d3f76af4b8db69c4c89a1b4ec7433a3a001428",
+      "git_blob_sha1": "ba3637a9fae1677941b2b3a2afd3edc7b46bcf59"
+    },
+    {
+      "path": "assets/motions/bong/jump.svg",
+      "bytes": 64792,
+      "sha256": "073a712f3928cdb7aa3c1de53fcf59878e29264d90c194f1af93bf73220a4c43",
+      "git_blob_sha1": "dd533c6e6733b7af13ee16b2d73d9d0e2960a78c"
+    },
+    {
+      "path": "assets/motions/bong/look.svg",
+      "bytes": 65800,
+      "sha256": "d94dcb4175d0064736ce4a83f448db0d690329e566371d4e84c274d23b0c4d94",
+      "git_blob_sha1": "371573faf65285493b31467c604f4d657bacbc27"
+    },
+    {
+      "path": "assets/motions/bong/nod.svg",
+      "bytes": 65677,
+      "sha256": "b8f98ba1dbc2d38460f24fd5bca6d3ce1420ac29d5e78ad179f53b219edac8ee",
+      "git_blob_sha1": "1afb21310d1c4c8cf870746ea099cd958e3c7570"
+    },
+    {
+      "path": "assets/motions/bong/point.svg",
+      "bytes": 65740,
+      "sha256": "ad234deaad37efed8207bb236c5d795563be307b13771fe4455abf13704971d8",
+      "git_blob_sha1": "70af824c5f9d5f641874178ce3bcc8554cf0ae48"
+    },
+    {
+      "path": "assets/motions/bong/push.svg",
+      "bytes": 64898,
+      "sha256": "3dac7b40c32bdb97849c1adb34491508035db5063ba092a7baee5a2e09cc3245",
+      "git_blob_sha1": "d16e6378e6d7a85643eb705783b59e1ea0645217"
+    },
+    {
+      "path": "assets/motions/bong/surprise.svg",
+      "bytes": 66474,
+      "sha256": "7e966ca2ee7c05cc44c0c40cfa0d197f394cb4f0484034297f336e111bb1aedd",
+      "git_blob_sha1": "2f097ec0d2afdc7144f0aa07dc9d453ddb577065"
+    },
+    {
+      "path": "assets/motions/bong/wave.svg",
+      "bytes": 65365,
+      "sha256": "f224ee6b8f5eafd231c8903a233ac415756e8dd8aa1d8814bfc434f678d18de2",
+      "git_blob_sha1": "8275da1b297aa0d44b48e601174cdb9992b2a508"
+    },
+    {
+      "path": "assets/props/print.svg",
+      "bytes": 1353,
+      "sha256": "8433bc78bffcdd0fa1227e298b314abf23b15a408ae677863fd93dfa0f09131f",
+      "git_blob_sha1": "305d2b76ba4f2db926babac0fbce3e53c52dba4d"
+    },
+    {
+      "path": "assets/props/sum.svg",
+      "bytes": 1901,
+      "sha256": "31bd8bf952e3fc54361b3e5359fa5fd89133b291add6a256779c4ac599fd64a7",
+      "git_blob_sha1": "21dd5f4e18dd82387e5a5974fe0bb7790f4d86de"
+    },
+    {
+      "path": "assets/props/wallet.svg",
+      "bytes": 1081,
+      "sha256": "4bac49d4e1e9120dd5969180a3fc1037827200c9960f23ad2e71c32da9bb414d",
+      "git_blob_sha1": "9a3f84417f16106580d747b8315faf3652178d30"
+    },
+    {
+      "path": "assets/ui/ask.svg",
+      "bytes": 417,
+      "sha256": "e065ff698f150ef846d06a6870473d68e2ee6fb55a2e6e333a4264bc87e7940d",
+      "git_blob_sha1": "6e01e81e67ea38406c36b8d548fe749599ed204a"
+    },
+    {
+      "path": "assets/ui/card-mint.svg",
+      "bytes": 3041,
+      "sha256": "4243867a86d0023b8f178cbf3c4f4b8182ad4ccfe1f422c2766bb587d9a605c3",
+      "git_blob_sha1": "bdc385cfb3b5d766ab094be2931e7b4846b74533"
+    },
+    {
+      "path": "assets/ui/card-peach.svg",
+      "bytes": 3041,
+      "sha256": "6580ace62c22a18f9b764f24254efb4302f96133ada61a8bc92bb024ad7bae46",
+      "git_blob_sha1": "b17e3cdef337f5753ede77a2a463117316db1262"
+    },
+    {
+      "path": "assets/ui/card-pink.svg",
+      "bytes": 3041,
+      "sha256": "3aa8b80848f72ceabb29f966573a7a1cc93040bdeeff29a4cce4b64265da60fc",
+      "git_blob_sha1": "3390095abd4c3da5309c972f92a5ca614b002cd2"
+    },
+    {
+      "path": "assets/ui/card-yellow.svg",
+      "bytes": 3041,
+      "sha256": "00fea6114ac1bf38afbcf35b4f4b421f53748392e2ff7154a2aa914dde1b3192",
+      "git_blob_sha1": "6b0e777af961fac53304e3533eee76f7e3261c28"
+    },
+    {
+      "path": "assets/ui/divider.svg",
+      "bytes": 1759,
+      "sha256": "b718f2ccb3134f98ffb6c90edac194f7ce087d1262708ca531bab959b5824524",
+      "git_blob_sha1": "cb29a14402ce79e07f49f74459b6ab8aaf468920"
+    },
+    {
+      "path": "assets/ui/glint.svg",
+      "bytes": 323,
+      "sha256": "3dcc8b822374fd0a1b4a1e6b2e91e648aca1e7dde4ecd8899d91181e3737f7c4",
+      "git_blob_sha1": "5a3c891e87501459c5dc0dc9057cee110408e301"
+    },
+    {
+      "path": "assets/ui/heart.svg",
+      "bytes": 315,
+      "sha256": "5536e7ab493abb7efdefc8b93a469113bcc00c03f7335506ac6d5c391cad2dd6",
+      "git_blob_sha1": "6014d734966bcba9c3ab6218ea334a4879a1d546"
+    },
+    {
+      "path": "assets/ui/icon-calendar.svg",
+      "bytes": 669,
+      "sha256": "ddb8140b2e398fbe31bfde7d5af722c1bf366bc0cda72a9cca55f20d01e88855",
+      "git_blob_sha1": "1087721962b381bfe3d4acd5b13d8cbe28268d70"
+    },
+    {
+      "path": "assets/ui/icon-coin.svg",
+      "bytes": 397,
+      "sha256": "b8f4de2b52c9e3d4acd573c76a67fe9b14563d422382eb41ed8e0270f2d80adc",
+      "git_blob_sha1": "cf37c36e5574c095ab501475d8a6d41dc661e406"
+    },
+    {
+      "path": "assets/ui/icon-heart.svg",
+      "bytes": 321,
+      "sha256": "f34491b15fd18be959c06dd454d2b29362099c05c7d9121efe31a2d4a3cc1e94",
+      "git_blob_sha1": "6b4eae175ff38d7007bbe445358cf3c25379f9d2"
+    },
+    {
+      "path": "assets/ui/icon-photo.svg",
+      "bytes": 497,
+      "sha256": "b90ffa0a7ea8479f861ed691bce66daaefa50afa03320045e69014320695af67",
+      "git_blob_sha1": "a793a2daf0ea3d9882eee747358093e82e12513c"
+    },
+    {
+      "path": "assets/ui/line.svg",
+      "bytes": 316,
+      "sha256": "b0b955dfa0bc378ef4fac4e7d9694554cdd4b9b544074364a64e60f06228e345",
+      "git_blob_sha1": "4f4108d1e6fdba73e8c55909623e5f36b0ec590b"
+    },
+    {
+      "path": "assets/ui/marker.svg",
+      "bytes": 322,
+      "sha256": "c6aee86a2451181efb03681391f8912aaf3701119bf0936f5da29c315b92548d",
+      "git_blob_sha1": "53e1d0f4b84510446f99bb3ddd1eff00fdb8b40a"
+    },
+    {
+      "path": "assets/ui/reply.svg",
+      "bytes": 420,
+      "sha256": "2c7b4e5440efaeca525171925f0adcbc43a1f41fefa0f49726dea20fd54d28dc",
+      "git_blob_sha1": "64de70d5a0913ecadb3b7d78e570e8e7ab509aea"
     },
     {
       "path": "assets/ui/style-tokens.json",
-      "bytes": 929,
-      "sha256": "60bf2eb98938baf33c6c94892373bd58496610c4af3dc12910dd87faad895284",
-      "git_blob_sha1": "a1e686c5d08f99521a53b4e6e473ff2e5a2c5f03"
+      "bytes": 1383,
+      "sha256": "ef7a8c9d1fa50279f46f7fcfbcc0a76952bdcb7e1e19fddadccc8dd93ae4f8b6",
+      "git_blob_sha1": "19b6453764cca1ad96cfa941be2d767ae26d8356"
+    },
+    {
+      "path": "assets/ui/tape.svg",
+      "bytes": 736,
+      "sha256": "e6cd5fc35f752c42da69a503d6291cee633af5428b57aa7013e7eb7067affb96",
+      "git_blob_sha1": "8f689065363b5061a8be1f3ad5dedf2f11bace18"
+    },
+    {
+      "path": "assets/ui/underline.svg",
+      "bytes": 325,
+      "sha256": "677dfef17e9b64d8c954e27a9ef1eeded5993ff16fc54889a75c7ae545489743",
+      "git_blob_sha1": "a5bef7ae661d1754c283dfa9c8d3d980118105a4"
     },
     {
       "path": "audio/original_bgm/.gitignore",
@@ -96,15 +432,51 @@
     },
     {
       "path": "docs/RELEASE-NOTES.md",
-      "bytes": 1571,
-      "sha256": "023ec07ef2b8d4d0638fffd359ee95b5037b55acef33959a4c9fb0377fa4a10b",
-      "git_blob_sha1": "87d35ea2a8293feb89815f8d4ef88d7cdffe13ef"
+      "bytes": 1015,
+      "sha256": "45270c2f8305f546dca5c62c8f84a8da58032b4096a32b105edc817c4c5119f3",
+      "git_blob_sha1": "187e467ec328f026d52c1b662b22e47bafa222dc"
+    },
+    {
+      "path": "docs/style/card.svg",
+      "bytes": 29261,
+      "sha256": "520be3bcefeccfeb33fccdcd692dcb0e0fc8548f9e68bfa7f1724581bd1739bb",
+      "git_blob_sha1": "2a41a6387143f764ad0644cec35a2d904b59f4f9"
+    },
+    {
+      "path": "docs/style/icon.svg",
+      "bytes": 573,
+      "sha256": "981816251ccd71cd86165bcd87fe24f9c906178f7dcc0720581629d4fcb113c4",
+      "git_blob_sha1": "7806192064030c22e5e04eda4a232201813948d0"
+    },
+    {
+      "path": "docs/style/motion.webp",
+      "bytes": 363282,
+      "sha256": "568446845ef168c1fb372ee2b0fdb4090e471444dfa377c95c67ea1e5dada737",
+      "git_blob_sha1": "f86b9392e9c80c224693d489a388a55ceef74b1d"
+    },
+    {
+      "path": "docs/style/prop.svg",
+      "bytes": 1994,
+      "sha256": "d49b8639ab8318fead3031fbac5cfb1646d2848e1e36a566bcf45d12489999a1",
+      "git_blob_sha1": "844947d4af3f4d0e2d6abc01c17ca028f1aa17c4"
+    },
+    {
+      "path": "docs/style/reference.png",
+      "bytes": 205751,
+      "sha256": "ea685bc32e1d29d33bdc46ec05107c171a0abba516c8d781bae5da0a26e41e52",
+      "git_blob_sha1": "f9633417e1a2d3107c34d044fb497e26232fa215"
+    },
+    {
+      "path": "docs/style/stamps.svg",
+      "bytes": 1885,
+      "sha256": "c867fba169802d1939337826fa5a53ab5bae89444de46c9c05f9367876a70624",
+      "git_blob_sha1": "6049e35220717d8e6bcff2056407d8efff9e577f"
     },
     {
       "path": "examples/prenatal-cost/README.md",
-      "bytes": 1024,
-      "sha256": "70a94288cc162eadc9c4ccefc966d1e8101066560264e250b8132e0e7ea281c0",
-      "git_blob_sha1": "fe29d1701f88ad0112bb2015d1d4466e81c3a050"
+      "bytes": 774,
+      "sha256": "41448df0958be96b9d71a84105975475b07317311d2b5096da39d0db5ae2d2ff",
+      "git_blob_sha1": "77f9605a9172535eeccf27c0422581eee004f67c"
     },
     {
       "path": "examples/prenatal-cost/costs-example.json",
@@ -132,45 +504,87 @@
     },
     {
       "path": "renderer/README.md",
-      "bytes": 2407,
-      "sha256": "be43038af04459ea21c1dd96ad9996d9c7dc8f0ff23f1dbb0de48c82ae2606e9",
-      "git_blob_sha1": "689c63d281c9cefdd556b87637c8c048b2df5784"
+      "bytes": 3902,
+      "sha256": "f5b14bc316e2da85af007be04958da96e0aaa995233c93bfb7a5c5a33b4e591d",
+      "git_blob_sha1": "451936cfb5902cc5df663656dcfb2852a2076b10"
     },
     {
-      "path": "renderer/actors.py",
-      "bytes": 4999,
-      "sha256": "a2e5e8776af0b6ffbe4d8fc16ce23952754be7cfef21ca8f0fe2ac675c25a4e1",
-      "git_blob_sha1": "3a96e46b6d586c05be99c8c52b490685f3a8cd34"
+      "path": "renderer/check_style.py",
+      "bytes": 3963,
+      "sha256": "1401de44a4b47d7462e8b0fcba4f91383451dea6846a3fa4aa3636879fadc3af",
+      "git_blob_sha1": "0652f9b0c98095a432cadca5008c85f91f9c2d88"
     },
     {
-      "path": "renderer/counters.py",
-      "bytes": 1998,
-      "sha256": "f2fbb896a1cc87a5887830a0dd7e969508d1a4e2865b753b2710876a6af5e6cf",
-      "git_blob_sha1": "e12a51c96d97b2cc72c96bcb8a9d3da6febf0f2c"
+      "path": "renderer/doodle/cards.py",
+      "bytes": 4996,
+      "sha256": "7899649e9a1dbed4f2c735766091d4b803fc5252399f499d8061dec4a5dfdd8d",
+      "git_blob_sha1": "ba99c710b4faa3d050b8ef3ac53e72e6d0ebbb4c"
     },
     {
-      "path": "renderer/drawing.py",
-      "bytes": 3108,
-      "sha256": "63b82fbaecfc4945342a165b665e542cd3eba56e573c16239ba5a6acf507a03b",
-      "git_blob_sha1": "14001fb8fe5179d7597aed86bc0cd6c464a60a6a"
+      "path": "renderer/doodle/characters.py",
+      "bytes": 7128,
+      "sha256": "efabdc4505e61588310cf73415bac280ce9c5cdaea0f7d34f41e6987b5705560",
+      "git_blob_sha1": "ddb9a3aa32ee75686a6f89bac168e7fc1bd963e5"
     },
     {
-      "path": "renderer/motion.py",
-      "bytes": 2650,
-      "sha256": "5f22243d5ca01099230d8cc921f0ddf1f96c8c7cdff112c2b84d1426ef651254",
-      "git_blob_sha1": "a57af93de6605189344ee016ef16846c5563f30d"
+      "path": "renderer/doodle/foley.py",
+      "bytes": 2761,
+      "sha256": "bf2060808d1247999b6482e10dafaf33391b9e0b27f29ad4f9d84a9d08d67723",
+      "git_blob_sha1": "ff0336295053c0de281c10f95cf02543c985a88e"
     },
     {
-      "path": "renderer/paper.py",
-      "bytes": 2984,
-      "sha256": "6c1a6059fb5ef3737177d9c6f1ba655931f5fe94dad2a1528159d1725ae2250f",
-      "git_blob_sha1": "a17bfb079f54e2bd36df3ed7d9a35673f378a68d"
+      "path": "renderer/doodle/ink.py",
+      "bytes": 4539,
+      "sha256": "2ad7bc97bf58be57bd020a7d75f63f239afbf347c8042e1c2dbb882addd36826",
+      "git_blob_sha1": "c014060f6b057be5fa3c12a51ec19b54642ceb6d"
+    },
+    {
+      "path": "renderer/doodle/layouts.py",
+      "bytes": 1983,
+      "sha256": "1a0ca9824ee4bd46e792f96222e748eeb9da3c9ec7a8b1c652399a0fef651f51",
+      "git_blob_sha1": "37c6b29d2a5305b697d8f2830c93d5ed4fe9aa2e"
+    },
+    {
+      "path": "renderer/doodle/motions.py",
+      "bytes": 2826,
+      "sha256": "9475f937468e5ee011d1f18adc7cb0b206c855b7307403f242fbea848951fdd2",
+      "git_blob_sha1": "073d64b2bb68913513c4163dbeb974f265b44613"
+    },
+    {
+      "path": "renderer/doodle/project.py",
+      "bytes": 4016,
+      "sha256": "a4c4b0f008b882b7bef83afdfd35ad8b79254671af42c3a792c0d582784b5fcb",
+      "git_blob_sha1": "7ed38234ec36099c66c3c99dabee01168f194623"
+    },
+    {
+      "path": "renderer/doodle/props.py",
+      "bytes": 4386,
+      "sha256": "86e2cd867c2d492e9c36caf171208673f5c7227f4005d03ebc03b962426f866e",
+      "git_blob_sha1": "cd51b63d366d1fbb8dec5baca65deea41500b76b"
+    },
+    {
+      "path": "renderer/doodle/scenes.py",
+      "bytes": 7687,
+      "sha256": "f5e820e2315c1825c0f0c3cef80b6e75a71dcf0b6202e8d58ae4f648262bc3a6",
+      "git_blob_sha1": "f08ef1857763f861ccc836c911a8b1e163c016a7"
+    },
+    {
+      "path": "renderer/export_kit.py",
+      "bytes": 9871,
+      "sha256": "887510cb6d34f5309b8543d73a97e39ea3c9fad093ac983e6bad7689f54518a5",
+      "git_blob_sha1": "bdd2dd32ac380da9929259760def12d376cb59fe"
+    },
+    {
+      "path": "renderer/export_style.py",
+      "bytes": 4988,
+      "sha256": "837763618a4a7a890767a274fdba60da4b666170855fc7f6d3e4d374837800d6",
+      "git_blob_sha1": "71341478a4e1d40cbcd2b9a18432b4886a4c2e1d"
     },
     {
       "path": "renderer/prepare_audio.py",
-      "bytes": 4417,
-      "sha256": "195d3e6afb097b1642bc20d13d407d06a4d6275a1719618c4db415c69c3d1f2e",
-      "git_blob_sha1": "c6af7ba4f06934c953db6f28d115d190de98da30"
+      "bytes": 4814,
+      "sha256": "9f35e964089a4765779c07bcb59629ca5b7a50f9ed44ba63dd2a909a53f87648",
+      "git_blob_sha1": "7dd4b03a2c15e1edcc1f40013ea4ed4cd15a1eef"
     },
     {
       "path": "renderer/raster.py",
@@ -179,10 +593,16 @@
       "git_blob_sha1": "fe0600799d486a218853d6e57f220cb600ff1888"
     },
     {
+      "path": "renderer/render_doodle.py",
+      "bytes": 5555,
+      "sha256": "60a64237e5e666ff206870bdd9823edb03c78ff1b44412138115809c8298bca7",
+      "git_blob_sha1": "b7a972bcf7d1529e727a01ff90fc86c987fef07a"
+    },
+    {
       "path": "renderer/render_example.py",
-      "bytes": 7098,
-      "sha256": "4d3cc49ab0358f9115799e931f8671a30869c42da9c1c116f207f87a99bb5f4a",
-      "git_blob_sha1": "034a95918973afc7235996420767b5597a57833d"
+      "bytes": 145,
+      "sha256": "722a0396988b7deadc937a564eef0f6a101f7944d422aefbe1e349384abc0758",
+      "git_blob_sha1": "a50c291ba52963c10e8fe48420f29dd212357e69"
     },
     {
       "path": "renderer/requirements.txt",
@@ -191,58 +611,40 @@
       "git_blob_sha1": "96c570423e4b991fade790c6585cdc018e75e31e"
     },
     {
-      "path": "renderer/scenes_cost.py",
-      "bytes": 8252,
-      "sha256": "68a9aff02929b2d68ff9460b4a07bcf108f263d628cdc7ae5801278deda33568",
-      "git_blob_sha1": "d59f0d497eb2464235ceb458ec65d1d77e55b379"
-    },
-    {
-      "path": "renderer/theme.py",
-      "bytes": 3283,
-      "sha256": "cc53828167c13c76b5a1176d6435b005b2d8230ff9e604d503c807ab65d1626d",
-      "git_blob_sha1": "4d344d8bcf5afb09a791a1b82298ba737759dfa6"
-    },
-    {
-      "path": "renderer/ui.py",
-      "bytes": 5680,
-      "sha256": "d31c3783264f3743584e8c6eb22884f4f0df5df19b519884b897612323c3fe3f",
-      "git_blob_sha1": "c15895a600e54fd3739942389c57e08b28e7e9e0"
+      "path": "renderer/style_example.py",
+      "bytes": 4522,
+      "sha256": "87113fb8ba3541cdf099e085cc9c65ca6173c2bdca2ca43cf779159bafaa9a3a",
+      "git_blob_sha1": "961be6c6782719af33e83b3391b5d3ccb14c8168"
     },
     {
       "path": "skills/NGUON-VA-PHAM-VI.md",
-      "bytes": 3151,
-      "sha256": "c2f87eaf5041f3ff6dcac91247b4ce7708b7e0947bfa9633560511feb95aeb3e",
-      "git_blob_sha1": "24c3028dfdf1914ee50d6be975baeb26a6048b1d"
+      "bytes": 3120,
+      "sha256": "79e2abc2c021c98510aa983a383b1da8162457f73a21e8535ff568031b2ee74f",
+      "git_blob_sha1": "a9267ec240b009343796250a5d45b6c90c349e5b"
     },
     {
       "path": "skills/QUY-TRINH.md",
-      "bytes": 2542,
-      "sha256": "3e928d963c62f80fe9040676ccb253ca616125528dad3c3e0cd180b013ece83c",
-      "git_blob_sha1": "35fc880ee646c143a0ea4963712477b50ff309f9"
+      "bytes": 1506,
+      "sha256": "61076b8212dbbd91ff987e56836104b0cc66260c4d48ddbace665b05f48f0748",
+      "git_blob_sha1": "7f06936e201432fa09948f82bddb8ded600d2713"
+    },
+    {
+      "path": "skills/art-bap-va-bong/SKILL.md",
+      "bytes": 1488,
+      "sha256": "485e4334819e8ba1aa1d9da1aa1280a8bda587c536a968ba9514e8925b9d5751",
+      "git_blob_sha1": "c26ef8ac29aacf472ab2bbbb0f2330129643402b"
     },
     {
       "path": "skills/art-chuyen-dong-2d/SKILL.md",
-      "bytes": 3235,
-      "sha256": "c9da0a596e17b9e28bcbbb7bd8dffc9c049a81210aa5755dc64e2f05f9be6107",
-      "git_blob_sha1": "7ac8a0126169a23dcb0f6884a7a90eea91d48104"
+      "bytes": 1349,
+      "sha256": "09f67ab1618d34f78190edc2e1985725284f7958a51897d2c2889ca60178937d",
+      "git_blob_sha1": "578564d81a91ec035cebfef9dee5835486298f78"
     },
     {
       "path": "skills/art-dung-remotion/SKILL.md",
-      "bytes": 5666,
-      "sha256": "3031ac9864590a899d33296dc79ce8bc0a543c37761e88c11be06a3c9b76c3b8",
-      "git_blob_sha1": "181a58cb995d7aa2951ed465d3427b8f398b6db5"
-    },
-    {
-      "path": "skills/art-dung-remotion/references/Art2DSmoke.tsx",
-      "bytes": 3499,
-      "sha256": "aa17cf404d3e640197d2e28533daf1e0532d942e874a5325b803b5b5d974d9ea",
-      "git_blob_sha1": "4bcf5b6457f2ad401acac5d651c6cf2b95997f39"
-    },
-    {
-      "path": "skills/art-dung-remotion/references/runbook.md",
-      "bytes": 2576,
-      "sha256": "2f86975bdc43d51329b380eb5b0ff975f85ac153b31e241fa59c4e621bd6b199",
-      "git_blob_sha1": "e6191f63aef45e3aa9024f032a6cac149f6485b5"
+      "bytes": 1510,
+      "sha256": "3f321eba49d66319983bb42cb3534acc228fe0ebb76eb761f94822806be890d9",
+      "git_blob_sha1": "22ca01b3ddbc84ab05ac5bc478e14f71d4003589"
     },
     {
       "path": "skills/art-giong-noi-khop-hinh/LOCAL-RUN.md",
@@ -269,28 +671,16 @@
       "git_blob_sha1": "f2034063c99db6d020c7c7cfbb0566d95be03b97"
     },
     {
-      "path": "skills/art-rig-bo-ba/SKILL.md",
-      "bytes": 2011,
-      "sha256": "c5b6ca472f51c8a8536f643e71fdf606e2c4521f4412ad896b215fc79fda0440",
-      "git_blob_sha1": "15b7e5a325ec956ccf04e249da10a170f1f37be5"
-    },
-    {
-      "path": "skills/art-rig-bo-ba/scripts/trich-rig.py",
-      "bytes": 1823,
-      "sha256": "73161a11f4af1d27ebd21d05c176675067f4f3f12256defcb9dd6b686c24c6ad",
-      "git_blob_sha1": "8333783cd10f93896c52c6f05892540991c3ea73"
-    },
-    {
       "path": "skills/art-ui-va-chu/SKILL.md",
-      "bytes": 3292,
-      "sha256": "ee15b3eab8cf0db871a92d18bbae2e239fd92acb6e56872ee6f422bb6022bb42",
-      "git_blob_sha1": "52467bde21cfa77bce878b6d6639ec8a242a60f9"
+      "bytes": 4146,
+      "sha256": "01505231fdd1626cdb49fa7a947aceb7d01fa47ca231cc1e7d4299ed488a6311",
+      "git_blob_sha1": "a89ef67473dfe5a24be994d312fe0ad5cda2a4fc"
     },
     {
       "path": "skills/art-viet-kich-ban-so/SKILL.md",
-      "bytes": 6553,
-      "sha256": "a455773ba4bf10f1489fa69e9a36908f68e546115d73bf8a135cfa5f03dad2aa",
-      "git_blob_sha1": "5db58df78ec83ead81cd34a53c07450d8eea84bf"
+      "bytes": 6483,
+      "sha256": "efba349224bdf8266456616e77530e3732cadc2018050baedfb22111d5736aa5",
+      "git_blob_sha1": "53a70b1a967451ffc3f28c52ff75771bc24c991d"
     },
     {
       "path": "skills/art-viet-kich-ban-so/references/kiem-chung.md",
@@ -299,10 +689,46 @@
       "git_blob_sha1": "7e5ee22acc3e2875937df08205ae4d18d1c05ee8"
     },
     {
+      "path": "template/HUONG-DAN.md",
+      "bytes": 4147,
+      "sha256": "9037501497c2cc6a9f26be2ed8382fde75f9100ed4c03a3a803ca43bee08480f",
+      "git_blob_sha1": "525dd7cacbb992b14dde3cc2d543d1275e6884c3"
+    },
+    {
+      "path": "template/art.js",
+      "bytes": 1722287,
+      "sha256": "68c0a51ab9401f56cbc8e8fee4863107cd23adccd5105b09d021c0df81567e89",
+      "git_blob_sha1": "91c820069bd3d7f4b4c9e4e093d96e35c1718261"
+    },
+    {
+      "path": "template/bo-cuc.json",
+      "bytes": 3583,
+      "sha256": "0e20b1d66390504702a99d96297e9b7f17474f3f7f77702fcc42eb3828347f74",
+      "git_blob_sha1": "efe93c3d2f008813e04890578ef79a6c6e5e0003"
+    },
+    {
+      "path": "template/index.html",
+      "bytes": 27949,
+      "sha256": "966cf07b18a0d5256f1c04773cf5bfe56628899b82d09a5a95dd0402b067b56b",
+      "git_blob_sha1": "c93100d0e1ae63ead850861181cbcbf6aae7b9d2"
+    },
+    {
+      "path": "template/mau.json",
+      "bytes": 1390,
+      "sha256": "e46ef46689aa9812becb7cf46f6839e5a98288d8e75a2cd5ea7bd79b18525cf0",
+      "git_blob_sha1": "86c7e6d216f9243b13877f5baca8f4382537ee46"
+    },
+    {
       "path": "tests/check_public.py",
-      "bytes": 1858,
-      "sha256": "1552dd5528c09168d7a26d3185298833669a97adfd0bd77f79f52ebf365434a5",
-      "git_blob_sha1": "b8cfe453f9276af0c2818ce56ae61c4d81d958a6"
+      "bytes": 11123,
+      "sha256": "e7ad3943bb79db107f1e00b607cac37286aeb6666a38ac05b2243684e854c823",
+      "git_blob_sha1": "947675c7b11e811b19e8af5bed091cf792192f97"
+    },
+    {
+      "path": "tests/test_style.py",
+      "bytes": 4733,
+      "sha256": "5d1f5fcc5fc7c64ec45d6d2bce77d09eb2b0c8b1d5626f3ece144ed1f7d83499",
+      "git_blob_sha1": "58386545f58ae9fc05dccf24418ad8926e1421e8"
     },
     {
       "path": "voice/.gitignore",
@@ -347,5 +773,5 @@
       "git_blob_sha1": "4580fea807e9e40fcbb44938b90b65e44961171b"
     }
   ],
-  "byte_count": 525390
+  "byte_count": 4699322
 }

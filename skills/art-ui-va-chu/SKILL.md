@@ -1,15 +1,27 @@
 ---
 name: art-ui-va-chu
-description: Áp hệ thẻ, biểu đồ, chữ và màu 2D ART nguyên bản vào cảnh Reel; kiểm tỷ lệ và độ dễ đọc trên điện thoại. Không dùng phong cách pixel của VID.
+description: Vẽ thêm component, thẻ UI, icon hoặc vật dụng cho bộ ART-VI Bắp và Bông. Dùng khi mở rộng thư viện nét tay và cần giữ nhịp chuyển động, tiếp xúc với nhân vật và chữ Việt. Phạm vi là hình trong cảnh, không phải CSS giao diện quản trị.
 ---
-# Từ câu thoại đến một khung hình
-Dùng token tại `assets/ui/style-tokens.json` và primitive trong `renderer/`. Đây là mẫu hình học; thay toàn bộ câu chữ, số liệu và đạo cụ. Thẻ nội dung không phải full-screen; giữ khoảng trống cho diễn xuất.
 
-- Khung thiết kế 720×1280; nhân theo cùng một hệ số nếu xuất 1080×1920. Mốc bố cục ART: đường chân y≈949 (74% chiều cao); thẻ mục phía trên trái, thường x≈96 (13% chiều ngang), y≈228 (18% chiều cao). Hàng dữ liệu rộng ≈530 (74% chiều ngang), cao 66–71, nét 3, bóng cứng lệch ~4 đơn vị. Khi nội dung dài, xuống dòng hoặc rút ý trước khi co chữ. Đây là mốc bố cục mẫu, không phải vùng an toàn tuyệt đối cho mọi app.
-- Thứ tự chú ý: nhãn mục đen → căn cứ trắng/ngà → con số kết quả tương phản nhất. Thẻ vuông; chỉ dùng pill khi đó là nút thực sự. Biểu đồ cột chồng hợp cho các phần cộng cùng đơn vị; **không** chồng 2 phương án loại trừ nhau. Với dữ liệu âm hoặc các đại lượng khác đơn vị, đổi cách biểu diễn.
-- Palette theo cảnh: vàng, hồng, xanh dương, trắng ngà và đen. Màu nhân vật giữ theo rig V11. Tạo độ tương phản giữa chủ thể và nền; nền trùng màu nhân vật thì chuyển nền hoặc đổi cách đặt nhân vật, **không tự đổi màu thân/cánh**.
-- V13 dùng Anton cho tiêu đề nổi và thẻ mục ngắn, Roboto Bold 700 cho chữ thân/số và các dòng bìa phụ; không đổi font tùy tiện. Đây là phông ART đã đối chiếu bằng mask, không khẳng định nhận diện đúng phông gốc của kênh khác. Chữ giải thích ít nén hơn. Không thêm nét đen làm bít dấu; nếu render bể dấu hoặc fallback thì dừng. Dùng font đúng tên và giấy phép trong repo. Nếu đóng kèm font, kiểm giấy phép đúng file font, không gộp tất cả thành OFL.
-- Duyệt tối thiểu 3 khung: bìa, thẻ dài/số dài nhất, biểu đồ/chốt. Thu xuống 360×640, phủ vùng nút/caption của nền tảng đăng đích nếu có, kiểm chữ Việt (“ĐỘ”, “TRIỆU”, “THÁNG”), lề, nét viền và độ tách hình–chữ. Kiểm cả khi mất tiếng. Không tự chuyển cảnh ở lúc vừa hiện số.
+# Mở rộng bộ Bắp & Bông
 
-## Quy cách hình mới
-Nền giấy là thớ sợi nhỏ và mảng bột nhẹ, tĩnh, không nhấp nháy, không đốm đen; chỉ biến đổi lớp nền, giữ glyph/viền 4px rõ. So khung 360×640 với nền cũ trước khi nghiệm thu. Chữ thân dùng sans Việt (Roboto Bold 700); giữ heading/font ART xác định trong token. Không áp font của dự án khác. Một biểu đồ tổng có thể là thanh cộng dồn thành phần cùng đơn vị, với tổng lớn duy nhất và hóa đơn nhỏ rõ. Chỉ vẽ phương án so sánh nếu brief cần. 
+Đọc [quy chuẩn hình và chuyển động](../../DESIGN.md), xem [mẫu hình](../../docs/style/reference.png) và [đoạn diễn](../../docs/style/motion.webp). Xác định điều người xem cần nhận ra, trạng thái trước và sau thao tác, điểm tay chạm nếu có. Nếu yêu cầu chỉ sửa một chi tiết, giữ nguyên những vùng còn lại.
+
+## Chọn nguồn gần nhất
+
+Dùng [thông số](../../assets/ui/style-tokens.json) và [ví dụ hũ tiết kiệm](../../renderer/style_example.py). Khi thử một món mới, tạo mô-đun riêng, giữ mẫu chuẩn để so sánh.
+
+- **Icon** dùng `path`, `oval`, `group`, `heart` trong [ink.py](../../renderer/doodle/ink.py). Vẽ riêng ở khung `BOXES["icon"]`. Nhìn hình 24 px rồi bỏ chi tiết khó đọc.
+- **Component** dùng `reveal(layer, f, start)` và màu nhấn đi từ cảnh vào. Tách phần nền, trạng thái và chữ để đổi dữ liệu. Xem `stamps` cho dãy phần tử có thời điểm khác nhau.
+- **Thẻ** dùng `card_base`, `FIELDS`, `result_layer`, `mount_card` trong [cards.py](../../renderer/doodle/cards.py). Chọn vùng giữa theo nội dung. Dùng `lettering` để xử lý tiếng Việt. Kiểm tra cả chữ ngắn, dài và số có đơn vị. Dùng `BOXES["cardMotion"]` cho cả chuỗi khi xuất riêng thẻ động để giữ trọn ghi chú lúc thẻ nhún.
+- **Đạo cụ** trả về `(svg, tay_bap, tay_bong)`. Dùng `contacts` trong [props.py](../../renderer/doodle/props.py) để đổi điểm cầm từ gốc vật sang hai tay đối xứng. Khi cầm một bên, đặt điểm bên còn lại thành `None`. Thử trực tiếp bằng `cast({"prop":"ten-moi"}, f, prop_draw=ham_ve)` trong [scenes.py](../../renderer/doodle/scenes.py). Kiểm tra trước, trong và sau khi chạm, cả lúc hai tay rời vật.
+- **Phản ứng với vật** dùng chung mốc hành động cho vật và nhân vật. Truyền `prop_gesture` vào `cast` khi cần đổi hướng nhìn, biểu cảm hoặc độ nhún trước lúc thẻ vào. Xem `jar_gesture` và `jar_scene`. Mắt đi theo vật, thân nhún sau va chạm, tay vẫn ở chỗ cầm. Khi thêm vào thư viện, nối phản ứng của vật vào `gesture` trong `scenes.py`.
+- **Nhân vật** lấy lại các lớp trong [characters.py](../../renderer/doodle/characters.py) và [motions.py](../../renderer/doodle/motions.py). Giữ nhân vật đã duyệt khi thêm vật dụng. Đổi vị trí tay thông qua điểm chạm của vật.
+
+Xuất hình tĩnh bằng `svg(body, BOXES["prop"])` hoặc khung tương ứng. Chạy `python renderer/check_style.py prop duong-dan.svg` với đúng loại `icon`, `part`, `card` hoặc `prop`. Xem lại trong khung dọc và so cạnh một mẫu cũ. Nếu thiếu môi trường chạy, ghi rõ bước chưa kiểm.
+
+## Khi đưa vào thư viện đầy đủ
+
+Với biểu tượng, cập nhật `ICONS` và `small_icon`. Với vật dụng, đăng ký hàm ở `PROPS`. Với thẻ hoặc thành phần mới, cung cấp dữ liệu cho `library()` và `save_asset` trong `renderer/export_kit.py`, khai báo vùng chữ và thời điểm hiện. Nối lựa chọn vào `template/index.html` và kiểm tra đường đi qua `renderer/doodle/project.py`. Đồng bộ cách ghép lớp giữa bản dựng và ảnh xuất từ trình chỉnh sửa.
+
+Xuất lại bằng `python renderer/export_kit.py`, bổ sung trường hợp kiểm thử của món mới và chạy `python tests/check_public.py`. Nếu đang làm từ gói tham chiếu rút gọn, giao mô-đun và hình mẫu để ghép vào repo đầy đủ. Đừng báo đã tích hợp khi mới có bản vẽ rời.

@@ -15,7 +15,7 @@ description: Viết kịch bản giải thích bằng con số cho video vector 
 5. Tự soạn lời, tình huống và đạo cụ cho kênh. Không chép transcript, giọng, logo hay footage Reel tham khảo. Không tự rút kết luận riêng về lịch tiêm, dinh dưỡng hoặc liều dùng từ một clip chi phí.
 
 ## Trang giao dựng
-Mỗi nhịp ghi **thời gian dự kiến | lời đọc | thẻ/số cuối | lớp chuyển động | ý người xem cần nhớ**. Mầm xanh lá/xanh dương/hồng dùng hình V11 đã duyệt; mặt kem ổn định, vành sáu cánh cùng màu thân có thể quay khi biểu cảm thay đổi. Không cho vành xoay liên tục hay ép miệng chạy theo từng tiếng nếu distract khỏi con số.
+Mỗi nhịp ghi **thời gian dự kiến | lời đọc | thẻ/số cuối | lớp chuyển động | ý người xem cần nhớ**. Chọn biểu cảm và cử động của Bắp hoặc Bông trong thư viện. Cho nhân vật hướng về đạo cụ, giữ số rõ khi người xem đọc và chỉ thêm phản ứng có ý nghĩa.
 
 Cho hàng căn cứ xuất hiện trước, hiện tổng theo từ khóa của voice, giữ số cuối trên màn đủ lâu để đọc. Thử bằng chính bản thu: nhấn số chính, nghỉ ngắn sau kết luận. Cảnh mới theo ý mới, không đổi cảnh chỉ để có nhịp. Ở mẫu, chữ lộ khoảng 0,2–0,3 giây; đây là tham chiếu, không phải thời gian đọc.
 

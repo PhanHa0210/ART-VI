@@ -1,50 +1,48 @@
 {
-  "viewBox": [
-    0,
-    0,
-    720,
-    1280
-  ],
-  "export": {
-    "width": 1080,
-    "height": 1920,
-    "fps": 30
-  },
+  "viewBox": [0, 0, 720, 1280],
+  "export": {"width": 1080, "height": 1920, "fps": 30},
+  "font": "PatrickHand-Regular.ttf",
   "colors": {
-    "ink": "#171717",
-    "paper": "#F1ECE8",
-    "yellow": "#F8DE01",
-    "pink": "#F167CF",
-    "blue": "#2543AB",
-    "green": "#18BB64",
-    "white": "#FFFDFB"
+    "ink": "#251e20",
+    "paper": "#fdfcfb",
+    "white": "#fffdf9",
+    "card": "#fffefa",
+    "caption": "#675451",
+    "divider": "#958580",
+    "yellow": "#ffe5a5",
+    "peach": "#ffb7a6",
+    "coral": "#fb8976",
+    "gold": "#ffcc57",
+    "mint": "#a1ddc4",
+    "pink": "#ffc7c6"
   },
-  "character": {
-    "pink": "#F966D1",
-    "blue": "#2864C7",
-    "green": "#16BD62",
-    "face": "#FFF3DC"
+  "accents": ["yellow", "mint", "peach", "pink"],
+  "materials": {
+    "coinLight": "#fff3bb", "lining": "#834840", "seam": "#ffe6bf",
+    "photo": "#494046", "print": "#8f8286", "calculator": "#ffbbaa", "display": "#fff8de"
   },
-  "ui": {
-    "outline": 3,
-    "hard_shadow": 4,
-    "safe_left": 95,
-    "safe_right": 625,
-    "content_width": 530,
-    "floor": 948
-  },
-  "fonts": {
-    "headline": "Anton Regular",
-    "body": "Roboto Bold 700",
-    "source": "Bundled licensed fonts, no width distortion"
+  "floor": 948,
+  "outline": 4.1,
+  "stroke": {"cap": "round", "join": "round", "icon": 3.2, "detail": 2.8, "fold": 3.5, "divider": 2.4},
+  "stage": {"center": 360, "bap": 241, "bong": 479, "cardY": 462, "dividerY": 396, "minType": 28},
+  "boxes": {
+    "icon": [-24, -24, 48, 48],
+    "cardBase": [112, 245, 496, 420],
+    "card": [109, 242, 502, 495],
+    "prop": [-89, -193, 178, 208],
+    "pose": [-110, 722, 220, 240]
   },
   "motion": {
-    "card_reveal_frames": 9,
-    "counter_settle_seconds": 0.9,
-    "jaw_states": [
-      "closed dash",
-      "O"
-    ],
-    "reveal_order": "top-to-bottom and left-to-right according to actual speech"
+    "sceneFrames": 240,
+    "actionFps": 12,
+    "actionFrames": 18,
+    "cardIn": 72,
+    "cardOffsets": [[0, 32], [5, -9], [9, 3], [13, 0]],
+    "rowStarts": [90, 119],
+    "rowLift": 8,
+    "rowFrames": 6,
+    "result": 148,
+    "reaction": 150,
+    "earlyReaction": 82
   }
 }

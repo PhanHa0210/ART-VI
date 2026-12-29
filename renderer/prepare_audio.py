@@ -1,10 +1,21 @@
-"""Freeze actual reviewed local WAVs and scene cues for the historical ART V13 example.
+"""Freeze reviewed WAVs and scene cues for the historical cost example.
 No automatic word alignment, no synthetic placeholder narration, no automatic music.
 """
 import argparse,json,hashlib,math,wave
 from pathlib import Path
 import numpy as np
-from scenes_cost import REQUIRED
+REQUIRED = [
+    ("line1", "line2", "line3"),
+    ("guideline", "example"),
+    ("unit", "count", "total"),
+    ("unit", "count", "total"),
+    ("blood_label", "blood_total", "repeat_label", "repeat_total", "ogtt_label", "ogtt_total", "total"),
+    ("unit", "count", "total"),
+    ("monitor_label", "monitor_total", "gbs_label", "gbs_total"),
+    ("unit", "count", "total"),
+    ("nipt_label", "total"),
+    ("base_label", "total", "exclude"),
+]
 ROOT=Path(__file__).resolve().parents[1]; PLAN=ROOT/'examples/prenatal-cost/script.json';SR=48000;FPS=30;SPF=1600
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def read16(p):

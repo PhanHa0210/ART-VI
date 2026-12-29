@@ -1,10 +1,7 @@
-# Ví dụ lịch sử V13 · dự trù chi phí khám thai
+# Dữ liệu minh họa
 
-Đây là **ví dụ minh họa cho pipeline**, không phải bảng giá hiện hành, lịch khám bắt buộc hay bản duyệt đăng mới. Giỏ số học 10 lượt tại Hà Nội, kể cả các hạng mục có điều kiện; tổng 15.740.000đ. NIPT là khoản lựa chọn tùy gói. Kiểm lại hướng dẫn, phạm vi, các bảng phí hiện hành trước khi dùng số thực tế. Chưa gồm tiền sinh, thuốc và các phát sinh. [Nguồn lịch sử](sources.md).
+[Các dòng chi phí](costs-example.json) và [ghi chú nguồn](sources.md) được lưu để đối chiếu phép tính lịch sử. Các giá trị minh họa không phải báo giá hiện hành hay chỉ định y tế.
 
-- `costs-example.json`: xác minh đơn giá × số lượt = thành tiền; tổng khớp.
-- `script.json`: 10 cảnh VO cũ (chưa gắn bất kỳ WAV nào).
-- `cues-template.json`: chưa duyệt/điền timing, không render thay voice.
-- Xem [renderer](../../renderer/README.md) để chạy proof và dựng local.
+Từ gốc repo, chạy `python renderer/render_example.py --cost-example --proof` để xem ba cảnh Bắp và Bông. Hai cảnh đầu lần lượt dùng dòng Tiền khám và Siêu âm. Cảnh cuối cộng riêng hai khoản đó. Bỏ `--proof` để xuất MP4.
 
-Dự án mới nên rút lời và rút các thẻ thừa theo skill, giữ các nhịp nghỉ tự nhiên và một tình huống rõ ràng.
+[Script](script.json) và [mẫu mốc lời đọc](cues-template.json) là dữ liệu cho tiện ích âm thanh riêng. Mốc đang để trống và chưa duyệt. Bắt đầu dự án hình mới bằng [mẫu JSON](../../template/mau.json).

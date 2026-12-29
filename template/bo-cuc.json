@@ -1,0 +1,178 @@
+{
+  "scenes": [
+    {
+      "name": "01-cuoi-tuan",
+      "layout": "cover",
+      "title": [
+        "Cuối tuần này",
+        "mình đi đâu?"
+      ],
+      "label": "Quỹ đi chơi",
+      "rows": [
+        [
+          "coin",
+          "Mỗi ngày",
+          "20.000 đ"
+        ],
+        [
+          "calendar",
+          "Số ngày",
+          "× 7"
+        ]
+      ],
+      "amount": "140.000 đ",
+      "note": "Để dành trong một tuần",
+      "accent": "yellow",
+      "prop": "wallet",
+      "bap": "look",
+      "bong": "joy",
+      "bapMotion": "look",
+      "bongMotion": "wave"
+    },
+    {
+      "name": "02-di-dau",
+      "layout": "dialogue",
+      "title": [
+        "Đi dã ngoại nhé?",
+        "Đi thôi!"
+      ],
+      "label": "Đi dã ngoại",
+      "rows": [
+        [
+          "coin",
+          "Phần Bắp",
+          "60.000 đ"
+        ],
+        [
+          "coin",
+          "Phần Bông",
+          "40.000 đ"
+        ]
+      ],
+      "amount": "100.000 đ",
+      "note": "Một buổi ở công viên",
+      "accent": "mint",
+      "prop": "none",
+      "bap": "look",
+      "bong": "joy",
+      "bapMotion": "point",
+      "bongMotion": "nod"
+    },
+    {
+      "name": "03-quy-chung",
+      "layout": "duo",
+      "title": [
+        "Chúng mình có",
+        "bao nhiêu nhỉ?"
+      ],
+      "label": "Quỹ đi chơi",
+      "rows": [
+        [
+          "coin",
+          "Mỗi ngày",
+          "20.000 đ"
+        ],
+        [
+          "calendar",
+          "Số ngày",
+          "× 7"
+        ]
+      ],
+      "amount": "140.000 đ",
+      "note": "Bắp và Bông cùng tiết kiệm",
+      "accent": "yellow",
+      "prop": "wallet",
+      "bap": "joy",
+      "bong": "joy",
+      "bapMotion": "cheer",
+      "bongMotion": "jump"
+    },
+    {
+      "name": "04-bap",
+      "layout": "bap",
+      "title": [
+        "Bắp chuẩn bị",
+        "đồ ăn!"
+      ],
+      "label": "Giỏ của Bắp",
+      "rows": [
+        [
+          "heart",
+          "Bánh mì",
+          "40.000 đ"
+        ],
+        [
+          "coin",
+          "Trái cây",
+          "20.000 đ"
+        ]
+      ],
+      "amount": "60.000 đ",
+      "note": "Chia đều cho hai đứa",
+      "accent": "peach",
+      "prop": "none",
+      "bap": "joy",
+      "bong": "look",
+      "bapMotion": "wave",
+      "bongMotion": ""
+    },
+    {
+      "name": "05-bong",
+      "layout": "bong",
+      "title": [
+        "Bông mang theo",
+        "gì thế nhỉ?"
+      ],
+      "label": "Giỏ của Bông",
+      "rows": [
+        [
+          "heart",
+          "Nước ép",
+          "30.000 đ"
+        ],
+        [
+          "coin",
+          "Bánh quy",
+          "10.000 đ"
+        ]
+      ],
+      "amount": "40.000 đ",
+      "note": "Bông thích vị dâu",
+      "accent": "pink",
+      "prop": "none",
+      "bap": "look",
+      "bong": "joy",
+      "bapMotion": "",
+      "bongMotion": "cheer"
+    },
+    {
+      "name": "06-con-lai",
+      "layout": "result",
+      "title": [
+        "Ăn xong rồi",
+        "còn bao nhiêu?"
+      ],
+      "label": "Quỹ còn lại",
+      "rows": [
+        [
+          "coin",
+          "Ban đầu",
+          "140.000 đ"
+        ],
+        [
+          "heart",
+          "Đã chi",
+          "100.000 đ"
+        ]
+      ],
+      "amount": "40.000 đ",
+      "note": "Để dành cho lần sau nhé!",
+      "accent": "mint",
+      "prop": "none",
+      "bap": "joy",
+      "bong": "joy",
+      "bapMotion": "jump",
+      "bongMotion": "cheer"
+    }
+  ]
+}
