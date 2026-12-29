@@ -1,0 +1,6 @@
+vieneu==3.9.0
+onnxruntime==1.32.0
+tokenizers==0.22.2
+huggingface-hub==1.33.0
+sea-g2p==0.13.0
+numpy==2.5.5

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+assets/
+output/
+*.wav
+*.mp3
+*.onnx
+*.data
+*.npz
+*.npy
+*.pt
+*.pth

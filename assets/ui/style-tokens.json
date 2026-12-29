@@ -1,0 +1,50 @@
+{
+  "viewBox": [
+    0,
+    0,
+    720,
+    1280
+  ],
+  "export": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30
+  },
+  "colors": {
+    "ink": "#171717",
+    "paper": "#F1ECE8",
+    "yellow": "#F8DE01",
+    "pink": "#F167CF",
+    "blue": "#2543AB",
+    "green": "#18BB64",
+    "white": "#FFFDFB"
+  },
+  "character": {
+    "pink": "#F966D1",
+    "blue": "#2864C7",
+    "green": "#16BD62",
+    "face": "#FFF3DC"
+  },
+  "ui": {
+    "outline": 3,
+    "hard_shadow": 4,
+    "safe_left": 95,
+    "safe_right": 625,
+    "content_width": 530,
+    "floor": 948
+  },
+  "fonts": {
+    "headline": "Anton Regular",
+    "body": "Roboto Bold 700",
+    "source": "Bundled licensed fonts, no width distortion"
+  },
+  "motion": {
+    "card_reveal_frames": 9,
+    "counter_settle_seconds": 0.9,
+    "jaw_states": [
+      "closed dash",
+      "O"
+    ],
+    "reveal_order": "top-to-bottom and left-to-right according to actual speech"
+  }
+}

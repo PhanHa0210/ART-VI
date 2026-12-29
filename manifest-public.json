@@ -1,0 +1,351 @@
+{
+  "release": "2026-12-29 ART-VI 2D clean source",
+  "skills": 7,
+  "renderer": "V13 source geometry, portable packaging",
+  "private_audio_or_model_weights": false,
+  "included_files": [
+    {
+      "path": ".gitignore",
+      "bytes": 557,
+      "sha256": "2efb255f24f04e81fcd71b1a294acb8cb2913f380cc0cd25f7a4a9335f2bb89f",
+      "git_blob_sha1": "22323f49e287b89b967a28da2b9afadba49a7b0d"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 934,
+      "sha256": "47f4662699f65d493661ddb7b6682d810b97b33abd7d9a2e1f95f91b08d1e05d",
+      "git_blob_sha1": "fb3acd6b5d20a4b7ea49b43af059ae174c853e2a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4354,
+      "sha256": "d5fa48a53e6b240166e08c1a2409e6de5c25d48f6ccb0b022345837c847b250f",
+      "git_blob_sha1": "25dd864c604b8f7f52205f3f7a13b6883d35da0a"
+    },
+    {
+      "path": "assets/characters/mascot-v11.svg",
+      "bytes": 28934,
+      "sha256": "7e9cefe0d8db1c2e321adac571fbb8f5420c27750e33ba682d72132cff86b688",
+      "git_blob_sha1": "76fa6edaa848dbee1ea1a9a01615f8dfe2c62903"
+    },
+    {
+      "path": "assets/fonts/Anton-OFL.txt",
+      "bytes": 4484,
+      "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+      "git_blob_sha1": "93feddee37145696e123ea65a6772cab09663f9e"
+    },
+    {
+      "path": "assets/fonts/Anton-Regular.ttf",
+      "bytes": 170812,
+      "sha256": "a4ba3a92350ebb031da0cb47630ac49eb265082ca1bc0450442f4a83ab947cab",
+      "git_blob_sha1": "4d65707db9d8663ccfa99cd28cd3a4e0025be178"
+    },
+    {
+      "path": "assets/fonts/README.md",
+      "bytes": 611,
+      "sha256": "09af6380e7e783d8390ff1916051741c44f35566c76ae7958c37d93013c8a56c",
+      "git_blob_sha1": "dfd58556e5675a7d3c4e857b5255cf52e1f8cf7a"
+    },
+    {
+      "path": "assets/fonts/Roboto-Bold-700.ttf",
+      "bytes": 159900,
+      "sha256": "4aaf8c5b661a386998c2e70cf2b87e2440f5404e0b8fd81164f0413fb3435ec6",
+      "git_blob_sha1": "651618564b510664348f0419d7869be392ebd666"
+    },
+    {
+      "path": "assets/fonts/Roboto-OFL.txt",
+      "bytes": 4394,
+      "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41",
+      "git_blob_sha1": "9c48e05a24fa2267e207ecf17560291b5621c197"
+    },
+    {
+      "path": "assets/ui/style-tokens.json",
+      "bytes": 929,
+      "sha256": "60bf2eb98938baf33c6c94892373bd58496610c4af3dc12910dd87faad895284",
+      "git_blob_sha1": "a1e686c5d08f99521a53b4e6e473ff2e5a2c5f03"
+    },
+    {
+      "path": "audio/original_bgm/.gitignore",
+      "bytes": 57,
+      "sha256": "9ee0eebd14dd4569fe4d34d55b2bb57a6f7f10a376b73956ab9e7c8fd5adf473",
+      "git_blob_sha1": "a412737bfebac4742d0305b856634eef269631c7"
+    },
+    {
+      "path": "audio/original_bgm/README.md",
+      "bytes": 1564,
+      "sha256": "5a4255689c8d4662f216b0ec5c7f34672f3567ef90052a06ed9762c015dd39d3",
+      "git_blob_sha1": "03f7160c5bea727381c3e36e06820a824365d273"
+    },
+    {
+      "path": "audio/original_bgm/art_bgm104.py",
+      "bytes": 4899,
+      "sha256": "8199775481e4300e497730d9179230cdabd8e9d196b592f5a1e14a0454059bb0",
+      "git_blob_sha1": "2f3014f7fb2c00d4dc9b98bb80682310d9463757"
+    },
+    {
+      "path": "audio/original_bgm/mix_user_wavs.py",
+      "bytes": 2776,
+      "sha256": "d1e6c35cca3d739814af6f962d34188834fe1fd424337ab24cd77ca1c4e09bb8",
+      "git_blob_sha1": "de9c207686cfad284a50e599754623124f8b5e8b"
+    },
+    {
+      "path": "audio/original_bgm/requirements.txt",
+      "bytes": 27,
+      "sha256": "1668a3152e33680d94637b13421c15e68bd97cd8701f7f555c691f5bc5c0b9f3",
+      "git_blob_sha1": "871c966c09f89af68c058514f0f7ecce9f1578d3"
+    },
+    {
+      "path": "docs/RELEASE-NOTES.md",
+      "bytes": 1571,
+      "sha256": "023ec07ef2b8d4d0638fffd359ee95b5037b55acef33959a4c9fb0377fa4a10b",
+      "git_blob_sha1": "87d35ea2a8293feb89815f8d4ef88d7cdffe13ef"
+    },
+    {
+      "path": "examples/prenatal-cost/README.md",
+      "bytes": 1024,
+      "sha256": "70a94288cc162eadc9c4ccefc966d1e8101066560264e250b8132e0e7ea281c0",
+      "git_blob_sha1": "fe29d1701f88ad0112bb2015d1d4466e81c3a050"
+    },
+    {
+      "path": "examples/prenatal-cost/costs-example.json",
+      "bytes": 6454,
+      "sha256": "cfc248d5d989c6215dcdede3d5e0456211413ebcd884ae6b136ad19d83af60e4",
+      "git_blob_sha1": "96e03b4d2ce89348fdc630a04daa917ad96a98bd"
+    },
+    {
+      "path": "examples/prenatal-cost/cues-template.json",
+      "bytes": 1792,
+      "sha256": "3ae1bdc637aa122f5478f2d842c6999d1d5bdde04922edd03d7f613c51c75286",
+      "git_blob_sha1": "081e54cee8c31ca0a0f05f0eabdd1320f8363063"
+    },
+    {
+      "path": "examples/prenatal-cost/script.json",
+      "bytes": 2178,
+      "sha256": "4ee7181fbc2b729f036e9b1688113ba8f4438573b2888abca57d86c91a65d26f",
+      "git_blob_sha1": "604d45c0db41206ba164eb7da8c7745938071063"
+    },
+    {
+      "path": "examples/prenatal-cost/sources.md",
+      "bytes": 2895,
+      "sha256": "ada30f82bfcc956f55c956a9cf808628cc61594cc6a42dff80d48d0b403fc12e",
+      "git_blob_sha1": "0892234135270a256c2ebd918cf85881ac0db554"
+    },
+    {
+      "path": "renderer/README.md",
+      "bytes": 2407,
+      "sha256": "be43038af04459ea21c1dd96ad9996d9c7dc8f0ff23f1dbb0de48c82ae2606e9",
+      "git_blob_sha1": "689c63d281c9cefdd556b87637c8c048b2df5784"
+    },
+    {
+      "path": "renderer/actors.py",
+      "bytes": 4999,
+      "sha256": "a2e5e8776af0b6ffbe4d8fc16ce23952754be7cfef21ca8f0fe2ac675c25a4e1",
+      "git_blob_sha1": "3a96e46b6d586c05be99c8c52b490685f3a8cd34"
+    },
+    {
+      "path": "renderer/counters.py",
+      "bytes": 1998,
+      "sha256": "f2fbb896a1cc87a5887830a0dd7e969508d1a4e2865b753b2710876a6af5e6cf",
+      "git_blob_sha1": "e12a51c96d97b2cc72c96bcb8a9d3da6febf0f2c"
+    },
+    {
+      "path": "renderer/drawing.py",
+      "bytes": 3108,
+      "sha256": "63b82fbaecfc4945342a165b665e542cd3eba56e573c16239ba5a6acf507a03b",
+      "git_blob_sha1": "14001fb8fe5179d7597aed86bc0cd6c464a60a6a"
+    },
+    {
+      "path": "renderer/motion.py",
+      "bytes": 2650,
+      "sha256": "5f22243d5ca01099230d8cc921f0ddf1f96c8c7cdff112c2b84d1426ef651254",
+      "git_blob_sha1": "a57af93de6605189344ee016ef16846c5563f30d"
+    },
+    {
+      "path": "renderer/paper.py",
+      "bytes": 2984,
+      "sha256": "6c1a6059fb5ef3737177d9c6f1ba655931f5fe94dad2a1528159d1725ae2250f",
+      "git_blob_sha1": "a17bfb079f54e2bd36df3ed7d9a35673f378a68d"
+    },
+    {
+      "path": "renderer/prepare_audio.py",
+      "bytes": 4417,
+      "sha256": "195d3e6afb097b1642bc20d13d407d06a4d6275a1719618c4db415c69c3d1f2e",
+      "git_blob_sha1": "c6af7ba4f06934c953db6f28d115d190de98da30"
+    },
+    {
+      "path": "renderer/raster.py",
+      "bytes": 2159,
+      "sha256": "1344e353dc423219395887228533dc1b504571e334c328518fe727459771a4db",
+      "git_blob_sha1": "fe0600799d486a218853d6e57f220cb600ff1888"
+    },
+    {
+      "path": "renderer/render_example.py",
+      "bytes": 7098,
+      "sha256": "4d3cc49ab0358f9115799e931f8671a30869c42da9c1c116f207f87a99bb5f4a",
+      "git_blob_sha1": "034a95918973afc7235996420767b5597a57833d"
+    },
+    {
+      "path": "renderer/requirements.txt",
+      "bytes": 88,
+      "sha256": "29d18a910d94b87c8da7ca62664d3bfcaac56339419f86199c529fd2ea3d0ec5",
+      "git_blob_sha1": "96c570423e4b991fade790c6585cdc018e75e31e"
+    },
+    {
+      "path": "renderer/scenes_cost.py",
+      "bytes": 8252,
+      "sha256": "68a9aff02929b2d68ff9460b4a07bcf108f263d628cdc7ae5801278deda33568",
+      "git_blob_sha1": "d59f0d497eb2464235ceb458ec65d1d77e55b379"
+    },
+    {
+      "path": "renderer/theme.py",
+      "bytes": 3283,
+      "sha256": "cc53828167c13c76b5a1176d6435b005b2d8230ff9e604d503c807ab65d1626d",
+      "git_blob_sha1": "4d344d8bcf5afb09a791a1b82298ba737759dfa6"
+    },
+    {
+      "path": "renderer/ui.py",
+      "bytes": 5680,
+      "sha256": "d31c3783264f3743584e8c6eb22884f4f0df5df19b519884b897612323c3fe3f",
+      "git_blob_sha1": "c15895a600e54fd3739942389c57e08b28e7e9e0"
+    },
+    {
+      "path": "skills/NGUON-VA-PHAM-VI.md",
+      "bytes": 3151,
+      "sha256": "c2f87eaf5041f3ff6dcac91247b4ce7708b7e0947bfa9633560511feb95aeb3e",
+      "git_blob_sha1": "24c3028dfdf1914ee50d6be975baeb26a6048b1d"
+    },
+    {
+      "path": "skills/QUY-TRINH.md",
+      "bytes": 2542,
+      "sha256": "3e928d963c62f80fe9040676ccb253ca616125528dad3c3e0cd180b013ece83c",
+      "git_blob_sha1": "35fc880ee646c143a0ea4963712477b50ff309f9"
+    },
+    {
+      "path": "skills/art-chuyen-dong-2d/SKILL.md",
+      "bytes": 3235,
+      "sha256": "c9da0a596e17b9e28bcbbb7bd8dffc9c049a81210aa5755dc64e2f05f9be6107",
+      "git_blob_sha1": "7ac8a0126169a23dcb0f6884a7a90eea91d48104"
+    },
+    {
+      "path": "skills/art-dung-remotion/SKILL.md",
+      "bytes": 5666,
+      "sha256": "3031ac9864590a899d33296dc79ce8bc0a543c37761e88c11be06a3c9b76c3b8",
+      "git_blob_sha1": "181a58cb995d7aa2951ed465d3427b8f398b6db5"
+    },
+    {
+      "path": "skills/art-dung-remotion/references/Art2DSmoke.tsx",
+      "bytes": 3499,
+      "sha256": "aa17cf404d3e640197d2e28533daf1e0532d942e874a5325b803b5b5d974d9ea",
+      "git_blob_sha1": "4bcf5b6457f2ad401acac5d651c6cf2b95997f39"
+    },
+    {
+      "path": "skills/art-dung-remotion/references/runbook.md",
+      "bytes": 2576,
+      "sha256": "2f86975bdc43d51329b380eb5b0ff975f85ac153b31e241fa59c4e621bd6b199",
+      "git_blob_sha1": "e6191f63aef45e3aa9024f032a6cac149f6485b5"
+    },
+    {
+      "path": "skills/art-giong-noi-khop-hinh/LOCAL-RUN.md",
+      "bytes": 1532,
+      "sha256": "de33116c3be056b5aeb4a6a0fb13943d6a255626644cd15647a9a41ee44b26af",
+      "git_blob_sha1": "81e21a5ac3e90fd6a5e59c1ce3412b0d46e43d81"
+    },
+    {
+      "path": "skills/art-giong-noi-khop-hinh/SKILL.md",
+      "bytes": 2480,
+      "sha256": "8400c07c8be05d9c0aa93d5905d4b788ffa3b626376698c2f20c5a5cd76503e1",
+      "git_blob_sha1": "6cc34e06f506ee40af0ca5e17e2bbb54a6124025"
+    },
+    {
+      "path": "skills/art-nghiem-thu-mp4/SKILL.md",
+      "bytes": 5254,
+      "sha256": "e4f45346f60d27e5decda503fb8e647a646e9544841ed0bccb1ab199fee77756",
+      "git_blob_sha1": "6a04f2007eab7df7aa0f4fad23141d7945fef5c3"
+    },
+    {
+      "path": "skills/art-nghiem-thu-mp4/scripts/verify_mp4.py",
+      "bytes": 6116,
+      "sha256": "662974f74c45a952d006aa9b515a18cb93e5ac011ea854e4eb8d046f4765327c",
+      "git_blob_sha1": "f2034063c99db6d020c7c7cfbb0566d95be03b97"
+    },
+    {
+      "path": "skills/art-rig-bo-ba/SKILL.md",
+      "bytes": 2011,
+      "sha256": "c5b6ca472f51c8a8536f643e71fdf606e2c4521f4412ad896b215fc79fda0440",
+      "git_blob_sha1": "15b7e5a325ec956ccf04e249da10a170f1f37be5"
+    },
+    {
+      "path": "skills/art-rig-bo-ba/scripts/trich-rig.py",
+      "bytes": 1823,
+      "sha256": "73161a11f4af1d27ebd21d05c176675067f4f3f12256defcb9dd6b686c24c6ad",
+      "git_blob_sha1": "8333783cd10f93896c52c6f05892540991c3ea73"
+    },
+    {
+      "path": "skills/art-ui-va-chu/SKILL.md",
+      "bytes": 3292,
+      "sha256": "ee15b3eab8cf0db871a92d18bbae2e239fd92acb6e56872ee6f422bb6022bb42",
+      "git_blob_sha1": "52467bde21cfa77bce878b6d6639ec8a242a60f9"
+    },
+    {
+      "path": "skills/art-viet-kich-ban-so/SKILL.md",
+      "bytes": 6553,
+      "sha256": "a455773ba4bf10f1489fa69e9a36908f68e546115d73bf8a135cfa5f03dad2aa",
+      "git_blob_sha1": "5db58df78ec83ead81cd34a53c07450d8eea84bf"
+    },
+    {
+      "path": "skills/art-viet-kich-ban-so/references/kiem-chung.md",
+      "bytes": 1446,
+      "sha256": "7098fd2295a34c3382eaba5d9f42807d3767a13ec7fa3ab391d3dc536555ee01",
+      "git_blob_sha1": "7e5ee22acc3e2875937df08205ae4d18d1c05ee8"
+    },
+    {
+      "path": "tests/check_public.py",
+      "bytes": 1858,
+      "sha256": "1552dd5528c09168d7a26d3185298833669a97adfd0bd77f79f52ebf365434a5",
+      "git_blob_sha1": "b8cfe453f9276af0c2818ce56ae61c4d81d958a6"
+    },
+    {
+      "path": "voice/.gitignore",
+      "bytes": 85,
+      "sha256": "454078a3ace780763f8bed04ae3f7fa418a17a90da215e8cfbf8faf1d899fb02",
+      "git_blob_sha1": "f61f86ea0dc9edd28c7fa197edf0b78902d7f6a4"
+    },
+    {
+      "path": "voice/README.md",
+      "bytes": 5148,
+      "sha256": "74eb81c65fc41eaac57b5d8891f47afa7df57406e4e4abefb325754678b94c0a",
+      "git_blob_sha1": "611bfb74fe280f31a2b48a1bb778c91827c9c98c"
+    },
+    {
+      "path": "voice/model-manifest.json",
+      "bytes": 4978,
+      "sha256": "26f09f2e14da63fce780c8da6f9cbb764b8b22bf0f0f6242615149236fd2d084",
+      "git_blob_sha1": "5dd25a2a914f3b6dd3343139905d47bfc6a55af9"
+    },
+    {
+      "path": "voice/models.py",
+      "bytes": 2505,
+      "sha256": "76c7f6944ee5a3ae5ade2a077d4fdd99159b20829cd2df311bb06d8a1a23e4cf",
+      "git_blob_sha1": "f78dc406d3e1a733891ddb78b84126f4d094be63"
+    },
+    {
+      "path": "voice/offline_guard.py",
+      "bytes": 3111,
+      "sha256": "df54cacebc459802bf93b0e63d3449aa7827c06f9426c3b7edb1e331e9d2069d",
+      "git_blob_sha1": "309ba7dece32f27b5d835af2e620c3e4e85585df"
+    },
+    {
+      "path": "voice/requirements.txt",
+      "bytes": 106,
+      "sha256": "fbdabb9af5cb7156cb4ba266eec7128b28daddbe8353e50303c966ddefa444cc",
+      "git_blob_sha1": "01219e21a1c752fd0d4f9fa6480a241ec5e1fd53"
+    },
+    {
+      "path": "voice/speak.py",
+      "bytes": 6154,
+      "sha256": "a1f257282c30240bed9c19542e874247c428eb6966191312f2c6becf9ab30775",
+      "git_blob_sha1": "4580fea807e9e40fcbb44938b90b65e44961171b"
+    }
+  ],
+  "byte_count": 525390
+}

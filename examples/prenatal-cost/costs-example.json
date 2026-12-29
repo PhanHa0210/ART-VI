@@ -1,0 +1,168 @@
+{
+  "scope": "Ví dụ 10 lượt khám dịch vụ Hà Nội; 7 siêu âm, 4 monitor nếu chỉ định, GBS nếu làm, TT2 nếu cần, NIPT dự trù 5 triệu tùy gói. Không phải phác đồ/hóa đơn. Làm tròn đơn giá đến 10.000 trước khi nhân.",
+  "rows": [
+    {
+      "group": "Tiền khám",
+      "label": "Khám bác sĩ",
+      "unit_vnd": 320000,
+      "quantity": 10,
+      "subtotal_vnd": 3200000,
+      "note": "Bình quân 3 đơn giá PS, TC, TA; làm tròn"
+    },
+    {
+      "group": "Siêu âm",
+      "label": "Bình quân giỏ 7 lần",
+      "unit_vnd": 390000,
+      "quantity": 7,
+      "subtotal_vnd": 2730000,
+      "note": "Bình quân gia quyền: 230k,400k,400k,4×430k; các loại giá khác nhau"
+    },
+    {
+      "group": "Máu và đường",
+      "label": "Máu đầu kỳ",
+      "unit_vnd": 1200000,
+      "quantity": 1,
+      "subtotal_vnd": 1200000,
+      "note": "CTM170k, ABO/Rh260k, HIV350k, giang mai200k, HBsAg140k, glucose80k"
+    },
+    {
+      "group": "Máu và đường",
+      "label": "Công thức máu lặp",
+      "unit_vnd": 170000,
+      "quantity": 1,
+      "subtotal_vnd": 170000,
+      "note": "Không lặp lại lần đầu"
+    },
+    {
+      "group": "Máu và đường",
+      "label": "Nghiệm pháp đường huyết 75g",
+      "unit_vnd": 270000,
+      "quantity": 1,
+      "subtotal_vnd": 270000,
+      "note": "Không cộng đường đói riêng trong nghiệm pháp"
+    },
+    {
+      "group": "Nước tiểu",
+      "label": "Kiểm tra nước tiểu",
+      "unit_vnd": 120000,
+      "quantity": 10,
+      "subtotal_vnd": 1200000,
+      "note": "Giả định thu riêng toàn phần từng lần; protein có thể dùng que thử"
+    },
+    {
+      "group": "Cuối thai kỳ",
+      "label": "Monitor theo chỉ định",
+      "unit_vnd": 320000,
+      "quantity": 4,
+      "subtotal_vnd": 1280000,
+      "note": "Nằm trong 10 lượt; không mặc định cho mọi người"
+    },
+    {
+      "group": "Cuối thai kỳ",
+      "label": "Xét nghiệm GBS nếu làm",
+      "unit_vnd": 350000,
+      "quantity": 1,
+      "subtotal_vnd": 350000,
+      "note": "PS; GBS không PCR"
+    },
+    {
+      "group": "Tiêm phòng",
+      "label": "Uốn ván đơn nếu cần 2 mũi",
+      "unit_vnd": 170000,
+      "quantity": 2,
+      "subtotal_vnd": 340000,
+      "note": "Tùy tiền sử và chỉ định; QĐ1139 còn hướng dẫn Tdap mỗi thai kỳ, giá khác, không cộng mặc định TT cùng Tdap"
+    },
+    {
+      "group": "NIPT",
+      "label": "NIPT theo dự trù",
+      "unit_vnd": 5000000,
+      "quantity": 1,
+      "subtotal_vnd": 5000000,
+      "note": "Mức dự trù minh họa. 7 giá gói khác phạm vi 5,24 triệu bình quân không đại diện thị trường"
+    }
+  ],
+  "group_subtotals": {
+    "Tiền khám": 3200000,
+    "Siêu âm": 2730000,
+    "Máu và đường": 1640000,
+    "Nước tiểu": 1200000,
+    "Cuối thai kỳ": 1630000,
+    "Tiêm phòng": 340000,
+    "NIPT": 5000000
+  },
+  "total_vnd": 15740000,
+  "rounded_vnd": 10000,
+  "sources": {
+    "MOH": [
+      "Bộ Y tế",
+      "23/04/2026; QĐ 1139/QĐ-BYT, tài liệu Hướng dẫn quốc gia, mục chăm sóc trước sinh, tr. 13–17. Lịch khuyến nghị và quản lý từng trường hợp.",
+      "https://vnpa.moh.gov.vn/wp-content/uploads/2026/05/QD-1139-Tai-lieu-huong-dan-cham-soc-SKSS.pdf"
+    ],
+    "PS": [
+      "BV Phụ Sản Hà Nội",
+      "Cập nhật 31/07/2026. Phí khám tự nguyện thường, không dùng phí chuyên gia/VIP.",
+      "https://benhvienphusanhanoi.vn/tin-tuc/42098"
+    ],
+    "PS2": [
+      "BV Phụ Sản Hà Nội",
+      "Bảng chi tiết 12/08/2026. Chỉ lấy cột giá dịch vụ; ô trống không tính là 0.",
+      "https://benhvienphusanhanoi.vn/tin-tuc/102285"
+    ],
+    "TC": [
+      "Hệ thống Thu Cúc TCI, Hà Nội",
+      "Bảng trực tuyến: chưa thấy ngày hiệu lực. Lấy cột giá dịch vụ.",
+      "https://benhvienthucuc.vn/bang-gia-dich-vu"
+    ],
+    "TA": [
+      "BVĐK Tâm Anh Hà Nội",
+      "Bài ngày 20/03/2025, bảng dành cho Hà Nội; loại bảng TP.HCM. Có thể đã thay đổi.",
+      "https://tamanhhospital.vn/kham-thai-bao-nhieu-tien/"
+    ],
+    "VM": [
+      "Vinmec Times City, Hà Nội",
+      "Bảng giá dịch vụ cho khách Việt Nam, tháng 12/2026; khác cơ sở Smart City.",
+      "https://www.vinmec.com/static/uploads/bang_gia_vinmec_ha_noi_t12_ebc3f6f9fe.pdf"
+    ],
+    "VS": [
+      "Vinmec Smart City, Hà Nội",
+      "Bảng giá dịch vụ cho khách Việt Nam tháng 12/2026; NIPT triSure3.",
+      "https://www.vinmec.com/static/uploads/bang_gia_vinmec_smart_city_nvn_t12_6d5713ac74.pdf"
+    ],
+    "MED": [
+      "MEDLATEC",
+      "NIPT 3 đơn thai, giá áp dụng 19/10/2024–31/12/2027.",
+      "https://medlatec.vn/danh-sach-goi-kham-suc-khoe/nipt-3-thai-don"
+    ],
+    "MOH2": [
+      "Bộ Y tế — bản đối chiếu hướng dẫn",
+      "Cùng QĐ1139, bản PDF trên cổng thông tin nhà nước cấp tỉnh nếu liên kết chính không mở, tr. 13–17.",
+      "https://storage-vnportal.vnpt.vn/gov-tha/6344/FileQuanTriTinTuc/QD-1139-Tai-lieu-huong-dan-cham-soc-SKSS639196186969239289.pdf#page=14"
+    ],
+    "Q1296": [
+      "Bộ Y tế",
+      "Quyết định 1296/QĐ-BYT ngày 08/05/2026, quy trình 149–150; monitor theo trường hợp, không mặc định mỗi tuần.",
+      "https://syt.angiang.gov.vn/Lists/QuanLyVanBan/Attachments/8602/Quyet%20dinh%20-%20Tai%20lieu%20HD%20QTKT%20San%20phu%20khoa%20-%20Tap%201.signed.pdf"
+    ],
+    "WHO": [
+      "WHO",
+      "Hướng dẫn chăm sóc trước sinh, B2.3: không chỉ định CTG thường quy cho tất cả.",
+      "https://iris.who.int/bitstream/handle/10665/250800/WHO-RHR-16.12-eng.pdf#page=6"
+    ],
+    "PSV": [
+      "BV Phụ Sản Hà Nội",
+      "22/05/2026: TT 150k; Tdap 770k; cúm 400k.",
+      "https://benhvienphusanhanoi.vn/tin-tuc/42095"
+    ],
+    "VNVC": [
+      "VNVC có cơ sở Hà Nội",
+      "12/12/2026 tiêm lẻ TT189k, Adacel798k, Boostrix856k.",
+      "https://vnvc.vn/gia-tiem-chung-vac-xin/"
+    ],
+    "MEDN": [
+      "MEDLATEC",
+      "NIPT đơn thai 2.5,3.5,4.5,7.5 triệu; phạm vi gói khác nhau.",
+      "https://medlatec.vn/dich-vu/xet-nghiem-nipt-sang-loc-truoc-sinh-khong-xam-lan-tiktok"
+    ]
+  }
+}

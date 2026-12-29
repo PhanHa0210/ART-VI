@@ -1,0 +1,52 @@
+[
+  {
+    "id": "p01",
+    "text": "Đi khám. Cả thai kỳ. Tốn bao nhiêu tiền?",
+    "pause_ms": 310
+  },
+  {
+    "id": "p02",
+    "text": "Bộ Y tế khuyến cáo sáu đến tám lượt cho thai kỳ nguy cơ thấp. Mình thử tính mười lượt khám dịch vụ tại Hà Nội nhé.",
+    "pause_ms": 330
+  },
+  {
+    "id": "p03",
+    "text": "Mỗi lượt khám bác sĩ, bình quân ba trăm hai mươi nghìn. Nhân mười lượt là ba triệu hai.",
+    "pause_ms": 370
+  },
+  {
+    "id": "p04",
+    "text": "Siêu âm, dự trù bình quân ba trăm chín mươi nghìn một lần. Bảy lần là hai triệu bảy trăm ba mươi nghìn.",
+    "pause_ms": 345
+  },
+  {
+    "id": "p05",
+    "text": "Xét nghiệm máu đầu kỳ: một triệu hai, gồm công thức máu, nhóm máu, đường máu và sàng lọc nhiễm trùng. Kiểm lại công thức máu, một trăm bảy mươi nghìn. Nghiệm pháp đường huyết, hai trăm bảy mươi nghìn. Tổng một triệu sáu trăm bốn mươi nghìn.",
+    "pause_ms": 365
+  },
+  {
+    "id": "p06",
+    "text": "Nước tiểu, một trăm hai mươi nghìn mỗi lần. Mười lần tính riêng, hết một triệu hai.",
+    "pause_ms": 330
+  },
+  {
+    "id": "p07",
+    "text": "Nếu bác sĩ chỉ định đo máy monitor, ba trăm hai mươi nghìn một lần. Bốn lần là một triệu hai trăm tám mươi nghìn. Xét nghiệm liên cầu B một lần nếu làm, thêm ba trăm năm mươi nghìn.",
+    "pause_ms": 345
+  },
+  {
+    "id": "p08",
+    "text": "Tiêm uốn ván, một trăm bảy mươi nghìn một mũi. Nếu cần hai mũi theo tiền sử, thêm ba trăm bốn mươi nghìn. Loại vắc xin khác có giá khác.",
+    "pause_ms": 345
+  },
+  {
+    "id": "p09",
+    "text": "Xét nghiệm NIPT, mình dự trù năm triệu đồng. Tùy gói, giá có thể khác nhé.",
+    "pause_ms": 345
+  },
+  {
+    "id": "p10",
+    "text": "Cộng tất cả các khoản trong ví dụ này, mười lăm triệu bảy trăm bốn mươi nghìn đồng. Chưa tính tiền sinh, thuốc và các khoản phát sinh.",
+    "pause_ms": 330
+  }
+]

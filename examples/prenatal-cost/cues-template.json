@@ -1,0 +1,99 @@
+{
+  "approved": false,
+  "timing_status": "PENDING: enter real cue seconds after listening",
+  "scenes": [
+    {
+      "id": "p01",
+      "events": {
+        "line1": null,
+        "line2": null,
+        "line3": null
+      }
+    },
+    {
+      "id": "p02",
+      "events": {
+        "guideline": null,
+        "example": null,
+        "guideline_label": null,
+        "lowrisk": null
+      }
+    },
+    {
+      "id": "p03",
+      "events": {
+        "unit": null,
+        "count": null,
+        "total": null
+      }
+    },
+    {
+      "id": "p04",
+      "events": {
+        "unit": null,
+        "count": null,
+        "total": null
+      }
+    },
+    {
+      "id": "p05",
+      "events": {
+        "blood_label": null,
+        "blood_total": null,
+        "repeat_label": null,
+        "repeat_total": null,
+        "ogtt_label": null,
+        "ogtt_total": null,
+        "total": null,
+        "details": null
+      }
+    },
+    {
+      "id": "p06",
+      "events": {
+        "unit": null,
+        "count": null,
+        "total": null
+      }
+    },
+    {
+      "id": "p07",
+      "events": {
+        "monitor_label": null,
+        "monitor_total": null,
+        "gbs_label": null,
+        "gbs_total": null,
+        "monitor_unit": null,
+        "monitor_count": null,
+        "gbs_unit": null,
+        "gbs_count": null
+      }
+    },
+    {
+      "id": "p08",
+      "events": {
+        "unit": null,
+        "count": null,
+        "total": null,
+        "type_note": null
+      }
+    },
+    {
+      "id": "p09",
+      "events": {
+        "nipt_label": null,
+        "total": null,
+        "condition": null
+      }
+    },
+    {
+      "id": "p10",
+      "events": {
+        "base_label": null,
+        "total": null,
+        "exclude": null,
+        "breakdown": null
+      }
+    }
+  ]
+}

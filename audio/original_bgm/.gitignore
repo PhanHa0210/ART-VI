@@ -1,0 +1,8 @@
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.m4a
+*.aac
+*.json
+__pycache__/
